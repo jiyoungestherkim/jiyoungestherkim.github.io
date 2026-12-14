@@ -8,7 +8,8 @@ cv_pdf:
 ---
 
 
-You can find my CV <a href='https://www.dropbox.com/scl/fi/ddnrjx85wwjqs2rzo2got/CV_Kim_202608.pdf?rlkey=9684hcx4yt5vpm9vxy2n7er3r&dl=0'> here</a>.
+You can find my CV <a href='https://www.dropbox.com/scl/fi/x886xrais25p0ayf894uq/CV_202612.pdf?rlkey=1k3k32dn4sam4r5zucsduuv7c&dl=0'> here</a>.
+
 
 
 <figure style="text-align: center;">
